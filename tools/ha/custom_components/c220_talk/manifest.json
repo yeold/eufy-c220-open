@@ -1,0 +1,11 @@
+{
+  "domain": "c220_talk",
+  "name": "eufy C220 speaker",
+  "version": "1.4.0",
+  "documentation": "https://github.com/example/eufy-c220-open",
+  "dependencies": [],
+  "codeowners": [],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "requirements": []
+}

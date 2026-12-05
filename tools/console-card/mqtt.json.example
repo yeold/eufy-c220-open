@@ -1,0 +1,11 @@
+{
+  "host": "192.168.1.30",
+  "port": 1883,
+  "user": "",
+  "pass": "",
+  "prefix": "c220",
+  "node": "c220",
+  "discovery": "homeassistant",
+  "interval": 30,
+  "url": "http://192.168.1.50:8080/"
+}

@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "eufy C220 speaker",
+        "description": "The camera must run the open stack (c220rtsp on port 8080).",
+        "data": {
+          "host": "Address",
+          "port": "HTTP port",
+          "name": "Name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach /api/status on that address. Check the camera is up and the port is right."
+    },
+    "abort": {
+      "already_configured": "That camera is already configured."
+    }
+  }
+}
